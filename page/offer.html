@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Offer Form</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="min-h-screen bg-gray-100">
+    <header class="bg-white border-b h-16 flex items-center gap-4 px-6">
+        <div class="flex items-center gap-2">
+            <a href="index.html">
+                <img
+                    src="ChatGPT Image Jan 22, 2026, 11_43_49 AM.png"
+                    alt="Nearnet Logo"
+                    class="h-12"
+                />
+            </a>
+        </div>
+
+        <div class="flex-1 mx-10">
+            <input
+                type="text"
+                placeholder="Search items, help, events nearby..."
+                class="w-full px-4 py-2 border rounded-full focus:outline-none focus:ring-2 focus:ring-[#CDFFE1]"
+            />
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button class="relative text-xl text-gray-600 hover:text-green-600">
+                <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full px-1">3</span>
+                <i class="fa-solid fa-bell"></i>
+            </button>
+
+            <a href="offer.html">
+                <button class="flex items-center gap-2 px-4 py-2 bg-white text-[#10b981] rounded-lg hover:bg-blue-100">
+                    <i class="fa-solid fa-plus"></i>
+                    Offer Resource
+                </button>
+            </a>
+
+            <a href="request.html">
+                <button class="flex items-center gap-2 px-4 py-2 bg-white text-[#10b981] rounded-lg hover:bg-blue-100">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    Request Resource
+                </button>
+            </a>
+
+            <a href="signin.html">
+                <button class="flex items-center gap-2 px-4 py-2 border rounded-lg hover:bg-slate-50">
+                    <i class="fa-solid fa-user"></i>
+                    Login
+                </button>
+            </a>
+        </div>
+    </header>
+
+    <div class="flex items-center justify-center py-12">
+        <div class="w-full max-w-md bg-white rounded-2xl shadow-lg p-6">
+            <div class="flex justify-center mb-4">
+                <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-orange-100">
+                    <i class="fa-solid fa-gift text-3xl"></i>
+                </div>
+            </div>
+
+            <h2 class="text-3xl font-bold text-center p-3">
+                Offer a Resource
+            </h2>
+            <p class="text-sm text-gray-500 text-center mb-6">
+                Share something with your neighbours
+            </p>
+
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">
+                        Resource Name
+                    </label>
+                    <input
+                        type="text"
+                        placeholder="e.g., Ladder, Power Drill, Board Games"
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+                    />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">
+                        Condition
+                    </label>
+                    <select
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-orange-400"
+                    >
+                        <option selected disabled>Select condition</option>
+                        <option>Brand New</option>
+                        <option>Used</option>
+                        <option>Old</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">
+                        Availabilty
+                    </label>
+                    <select
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-orange-400"
+                    >
+                        <option selected disabled>Select Availabilty</option>
+                        <option>Always Available</option>
+                        <option>On requests</option>
+                    </select>
+                </div>
+
+                <button
+                    class="w-full bg-orange-500 hover:bg-teal-600 text-white text-sm font-medium py-2.5 rounded-lg flex items-center justify-center gap-2 transition"
+                >
+                    Submit Request
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
